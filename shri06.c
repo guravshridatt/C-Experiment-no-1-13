@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main() {
  int a = 5, b = 10, c = 2, result1, result2;
- result1 = a + b * c; // evaluated as a + (b * c)
+ result1 = a + b * c; 
  result2 = (a + b) * c;
  printf("a + b * c = %d\n", result1);
  printf("(a + b) * c = %d\n", result2);
